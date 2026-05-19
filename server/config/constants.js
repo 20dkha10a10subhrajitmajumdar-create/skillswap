@@ -1,0 +1,17 @@
+module.exports = {
+  JWT_ACCESS_EXPIRES: '15m',
+  JWT_REFRESH_EXPIRES: '7d',
+  BCRYPT_ROUNDS: process.env.NODE_ENV === 'production' ? 12 : 10,
+  MAX_SKILLS_OFFERED: 10,
+  MAX_SKILLS_WANTED: 10,
+  MATCH_RADIUS_KM: 50,
+  DEFAULT_PAGE_SIZE: 12,
+  MAX_PAGE_SIZE: 50,
+  ROLES: { USER: 'user', MENTOR: 'mentor', ADMIN: 'admin' },
+  REQUEST_STATUS: { PENDING: 'pending', ACCEPTED: 'accepted', DECLINED: 'declined', CANCELLED: 'cancelled', COMPLETED: 'completed' },
+  SESSION_STATUS: { UPCOMING: 'upcoming', ONGOING: 'ongoing', COMPLETED: 'completed', CANCELLED: 'cancelled' },
+  SESSION_MODES: { ONLINE: 'online', INPERSON: 'in-person', HYBRID: 'hybrid' },
+  NOTIFICATION_TYPES: { REQUEST: 'request', MESSAGE: 'message', BADGE: 'badge', REVIEW: 'review', SESSION: 'session', SYSTEM: 'system' },
+  BADGES: ['Top Mentor', 'Fast Learner', 'Community Helper', 'Streak Master', 'Skill Guru', 'First Swap'],
+  XP_EVENTS: { SWAP_COMPLETED: 100, REVIEW_GIVEN: 20, REVIEW_RECEIVED: 20, SESSION_HOSTED: 50, POST_LIKED: 5, FIRST_SWAP: 200 },
+};
